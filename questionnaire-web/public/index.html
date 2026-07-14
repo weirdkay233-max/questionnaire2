@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>大学生亲密关系中的自我独立性认同与健康恋爱关系期待问卷</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <main>
+    <section class="welcome" id="welcome">
+      <p class="eyebrow">匿名研究问卷</p>
+      <h1>大学生亲密关系中的自我独立性认同与健康恋爱关系期待问卷</h1>
+      <div class="notice">
+        <h2>知情同意</h2>
+        <p>本问卷用于《性心理学》课程结课论文研究，旨在了解大学生及青年群体对亲密关系中自我独立、共同成长与边界感的看法。问卷匿名收集，不涉及可直接识别个人身份的信息；题目没有对错，请按真实想法作答。</p>
+        <p>您可随时停止作答。提交后数据将用于汇总分析。即使目前没有恋爱经历，也可根据对理想亲密关系的理解作答。</p>
+        <p id="contact"></p>
+      </div>
+      <button class="start" id="startButton">我已阅读并同意，开始答题</button>
+    </section>
+
+    <form id="questionnaire" novalidate hidden>
+      <header class="progress-header">
+        <div class="brand">亲密关系问卷</div>
+        <div class="progress-copy" id="progressCopy">已完成 0%</div>
+        <div class="progress-track"><span id="progressBar"></span></div>
+      </header>
+      <div class="form-content" id="formContent"></div>
+      <section class="submit-area">
+        <p>开放题为选填，其余显示的题目均为必填。</p>
+        <button class="submit" type="submit">提交问卷</button>
+      </section>
+    </form>
+  </main>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="/config.js"></script>
+  <script src="/app.js"></script>
+</body>
+</html>
